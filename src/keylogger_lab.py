@@ -7,7 +7,6 @@ envia dados pela rede. O usuário precisa iniciar e encerrar a demonstração.
 
 from __future__ import annotations
 
-import logging
 from datetime import datetime, timezone
 from pathlib import Path
 import tkinter as tk
@@ -133,7 +132,6 @@ class KeyboardLab:
         if not self.active:
             return
 
-        # Registra teclas especiais por nome e caracteres imprimíveis.
         value = event.char if event.char and event.char.isprintable() else event.keysym
         event_type = "CHAR" if event.char and event.char.isprintable() else "KEY"
         self._write_event(event_type, value)
