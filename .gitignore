@@ -1,0 +1,18 @@
+# Logs gerados durante a execução do laboratório
+output/*
+!output/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
